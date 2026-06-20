@@ -1,0 +1,124 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
+
+:root {
+    --ui-font-family: "Inter", sans-serif;
+
+    --ui-bg: #f3f6fb;
+    --ui-surface: #ffffff;
+    --ui-surface-2: #f8fafc;
+    --ui-surface-3: #eef3f9;
+
+    --ui-border: #d9e2ec;
+    --ui-border-strong: #c7d3e0;
+
+    --ui-text: #17212b;
+    --ui-text-soft: #4b5a6a;
+    --ui-text-muted: #728196;
+
+    --ui-primary: #233143;
+    --ui-primary-hover: #1a2533;
+    --ui-primary-active: #1e40af;
+    --ui-primary-soft: #eaf2ff;
+
+    --ui-success-bg: #eaf8ef;
+    --ui-success-text: #1f7a3d;
+
+    --ui-neutral-bg: #eef2f6;
+    --ui-neutral-text: #516071;
+
+    --ui-danger-bg: #fdecec;
+    --ui-danger-text: #c0392b;
+
+    --ui-shadow-xs: 0 2px 8px rgba(15, 23, 42, 0.04);
+    --ui-shadow-sm: 0 6px 18px rgba(15, 23, 42, 0.06);
+    --ui-shadow-md: 0 14px 40px rgba(15, 23, 42, 0.08);
+
+    --ui-radius-xs: 0.45rem;
+    --ui-radius-sm: 0.65rem;
+    --ui-radius-md: 0.9rem;
+    --ui-radius-lg: 1.2rem;
+    --ui-radius-xl: 1.5rem;
+
+    --ui-navbar-height: 5.25rem;
+    --ui-logo-height: 3rem;
+
+    --ui-transition-fast: 180ms ease;
+    --ui-transition-normal: 240ms ease;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+    min-height: 100%;
+}
+
+body {
+    margin: 0;
+    font-family: var(--ui-font-family);
+    background:
+        radial-gradient(circle at top left, rgba(37, 99, 235, 0.04), transparent 18%),
+        linear-gradient(180deg, #f8fbff 0%, var(--ui-bg) 100%);
+    color: var(--ui-text);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    letter-spacing: -0.01em;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+    font: inherit;
+}
+
+.numeros-contables {
+    font-variant-numeric: tabular-nums;
+}
+
+.app-shell {
+    min-height: 100vh;
+    padding-top: calc(var(--ui-navbar-height) + 2rem);
+}
+
+.ui-card {
+    background: linear-gradient(180deg, #ffffff 0%, #fcfdff 100%);
+    border: 1px solid rgba(217, 226, 236, 0.95);
+    border-radius: var(--ui-radius-xl);
+    box-shadow: var(--ui-shadow-sm);
+}
+
+.ui-section-title {
+    margin: 0;
+    font-size: 1.6rem;
+    font-weight: 800;
+    letter-spacing: -0.025em;
+    color: var(--ui-text);
+}
+
+.ui-section-subtitle {
+    margin: 0.35rem 0 0;
+    font-size: 0.95rem;
+    color: var(--ui-text-muted);
+    line-height: 1.5;
+}
+
+.ui-muted {
+    color: var(--ui-text-muted);
+}
+
+.ui-divider {
+    border: 0;
+    border-top: 1px solid var(--ui-border);
+    margin: 1.25rem 0;
+}

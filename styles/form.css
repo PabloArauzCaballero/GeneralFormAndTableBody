@@ -1,0 +1,144 @@
+:root{
+    --colspan: 3;
+}
+
+.ui-form-shell {
+    background: transparent;
+    width: 100%;
+}
+
+.ui-general-form {
+    display: grid;
+    grid-template-columns: repeat(var(--colspan), minmax(0, 1fr));
+    gap: 1.1rem 1.25rem;
+}
+
+.ui-form-card {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    padding: 0.25rem;
+    overflow: hidden;
+    position: relative;
+}
+.ui-form-card::before {
+    content: "";
+    position: absolute;
+    inset: 0 0 auto 0;
+    height: 4px;
+    background: linear-gradient(90deg, var(--ui-primary), #60a5fa);
+}
+
+.type-form{
+    background-color: var(--ui-primary);
+}
+
+.ui-form-title {
+    margin: 0 0 1.5rem;
+    color: var(--ui-text);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 1.5rem;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+}
+
+.ui-form-group {
+    margin-bottom: 1.1rem;
+}
+
+.ui-form-label {
+    display: inline-block;
+    margin-bottom: 0.5rem;
+    font-weight: 700;
+    color: var(--ui-text);
+    font-size: 0.92rem;
+}
+
+.ui-form-control,
+.ui-form-select {
+    min-height: 3rem;
+    border-radius: 0.85rem;
+    border: 1px solid var(--ui-border-strong);
+    background-color: #ffffff;
+    color: var(--ui-text);
+    padding-inline: 0.95rem;
+    box-shadow: none !important;
+    transition:
+        border-color var(--ui-transition-fast),
+        box-shadow var(--ui-transition-fast),
+        background-color var(--ui-transition-fast);
+}
+
+.ui-form-control::placeholder {
+    color: #98a4b3;
+}
+
+.btn-wrapper{
+    grid-column: span var(--colspan);
+    display: flex;
+    gap: 1rem;
+    justify-content: flex-end;
+}
+
+.ui-form-control:hover,
+.ui-form-select:hover {
+    border-color: #b7c6d8;
+}
+
+.ui-form-control:focus,
+.ui-form-select:focus {
+    border-color: rgba(37, 99, 235, 0.55);
+    box-shadow: 0 0 0 0.2rem rgba(37, 99, 235, 0.12) !important;
+    background-color: #ffffff;
+}
+
+.ui-form-extra {
+    margin: 1.25rem 0 1.5rem;
+    padding: 1rem 1rem 0.25rem;
+    border: 1px solid #dbeafe;
+    background: linear-gradient(180deg, #f8fbff 0%, #f3f8ff 100%);
+    border-radius: var(--ui-radius-md);
+}
+
+.ui-form-extra-title {
+    margin: 0 0 1rem;
+    font-size: 0.78rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--ui-primary);
+}
+
+.ui-btn-primary {
+    min-height: 3rem;
+    max-width: 50%;
+    padding: 0.75rem 1.3rem;
+    border: 1px solid var(--ui-primary);
+    border-radius: 0.85rem;
+    background: linear-gradient(180deg, var(--ui-primary) 0%, #1f2b3a 100%);
+    color: #ffffff;
+    font-weight: 700;
+    box-shadow: 0 8px 18px rgba(37, 99, 235, 0.16);
+    transition:
+        transform var(--ui-transition-fast),
+        box-shadow var(--ui-transition-fast),
+        background-color var(--ui-transition-fast),
+        border-color var(--ui-transition-fast);
+}
+
+.ui-btn-primary:hover {
+    background: linear-gradient(180deg, var(--ui-primary-hover) 0%, var(--ui-primary-hover) 100%);
+    border-color: var(--ui-primary-hover);
+    transform: translateY(-1px);
+    color: #ffffff;
+}
+
+.ui-btn-primary:active {
+    transform: translateY(0);
+}
+
+.ui-btn-primary:focus {
+    box-shadow: 0 0 0 0.2rem rgba(37, 99, 235, 0.14), 0 8px 18px rgba(37, 99, 235, 0.14);
+}
